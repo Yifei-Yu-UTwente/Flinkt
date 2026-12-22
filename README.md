@@ -1,6 +1,6 @@
-# FlinKT website
+# Flinkt website
 
-A responsive, static website starter for the FlinKT research community. It uses plain HTML, CSS and JavaScript, so no build step or package manager is required.
+A responsive, static website starter for the Flinkt research community. It uses plain HTML, CSS and JavaScript, so no build step or package manager is required.
 
 ## What's included
 
